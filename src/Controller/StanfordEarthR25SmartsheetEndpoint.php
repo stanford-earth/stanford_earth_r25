@@ -127,7 +127,7 @@ class StanfordEarthR25SmartsheetEndpoint extends ControllerBase {
     $this->logger->info('signature: '.$xyz);
     $xyz = print_r($payload,true);
     $this->logger->info('payload: '.$xyz);
-    $expectedSig = hash_hmac('sha256', $payload, "3m36pjg83l5kdf4auio7kr2zou");
+    $expectedSig = hash_hmac('sha256', $payload, "m4kd19lt9zn6xfrdh0fdyvwvs");
     $xyz = print_r($expectedSig, true);
     $this->logger->info('expected: '.$xyz);
     if (!hash_equals($expectedSig, $signature)) {
