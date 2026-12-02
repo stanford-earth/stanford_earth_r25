@@ -253,7 +253,7 @@ class StanfordEarthR25Service {
 
       // If the request returns an error, report it.
       if ($result->getStatusCode() > 206) {
-        $errmsg = 'HTTP Error response from R25 API: ' . $result->getReasonPhrase();
+        $errmsg = 'HTTP '. $result->getStatusCode() . ' Error response from R25 API: ' . $result->getReasonPhrase();
         $this->logger->error($errmsg);
         $api_result['status']['message'] = $errmsg;
         return $api_result;
